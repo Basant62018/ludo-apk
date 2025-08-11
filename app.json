@@ -1,0 +1,43 @@
+{
+  "expo": {
+    "name": "Ludo Looto",
+    "slug": "ludo-looto",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/images/ludolooto.png",
+    "scheme": "myapp",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "ios": {
+      "supportsTablet": true,
+      "infoPlist": {
+        "LSApplicationQueriesSchemes": [
+          "whatsapp"
+        ]
+      }
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "single",
+      "favicon": "./assets/images/ludolooto.png"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-font",
+      "expo-web-browser"
+    ],
+    "experiments": {
+      "typedRoutes": true
+    },
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "77cd2b2b-11d8-48dc-9707-4e199fc651b9"
+      }
+    },
+    "owner": "deepak3242",
+    "android": {
+      "package": "com.deepak3242.ludolooto"
+    }
+  }
+}
